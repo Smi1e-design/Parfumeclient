@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1120">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f1319" />
+      <stop offset="100%" stop-color="#040507" />
+    </linearGradient>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8a6a36" />
+      <stop offset="100%" stop-color="#d5bb84" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1120" rx="36" fill="url(#bg)" />
+  <circle cx="730" cy="240" r="170" fill="#b8965b" fill-opacity="0.11" />
+  <circle cx="160" cy="940" r="190" fill="#3a4352" fill-opacity="0.22" />
+  <rect x="132" y="142" width="636" height="836" rx="32" fill="none" stroke="url(#line)" stroke-width="3" />
+  <line x1="214" y1="344" x2="686" y2="344" stroke="url(#line)" stroke-width="2" />
+  <line x1="214" y1="782" x2="686" y2="782" stroke="url(#line)" stroke-width="2" />
+  <text x="450" y="286" text-anchor="middle" font-size="54" font-family="Georgia, Times New Roman, serif" letter-spacing="10" fill="#d7c08e">CREED</text>
+  <text x="450" y="520" text-anchor="middle" font-size="76" font-family="Georgia, Times New Roman, serif" fill="#f3ebdb">Midnight</text>
+  <text x="450" y="612" text-anchor="middle" font-size="76" font-family="Georgia, Times New Roman, serif" fill="#f3ebdb">Signature</text>
+  <text x="450" y="706" text-anchor="middle" font-size="24" font-family="Trebuchet MS, Segoe UI, sans-serif" letter-spacing="7" fill="#b8a37b">CURATED PRODUCT IMAGE</text>
+  <text x="450" y="846" text-anchor="middle" font-size="26" font-family="Trebuchet MS, Segoe UI, sans-serif" letter-spacing="5" fill="#948262">Matched strictly to product name</text>
+</svg>

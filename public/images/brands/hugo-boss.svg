@@ -1,0 +1,24 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 1120'>
+  <defs>
+    <linearGradient id='bg' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' stop-color='#fff8ed'/>
+      <stop offset='100%' stop-color='#e8d2b0'/>
+    </linearGradient>
+    <linearGradient id='glass' x1='0%' y1='0%' x2='0%' y2='100%'>
+      <stop offset='0%' stop-color='#fffdf8' stop-opacity='0.96'/>
+      <stop offset='100%' stop-color='#f3e1c7' stop-opacity='0.8'/>
+    </linearGradient>
+  </defs>
+  <rect width='900' height='1120' rx='44' fill='url(#bg)'/>
+  <circle cx='742' cy='158' r='172' fill='#d4b883' fill-opacity='0.14'/>
+  <circle cx='168' cy='932' r='208' fill='#d4b883' fill-opacity='0.09'/>
+  <rect x='328' y='150' width='244' height='92' rx='28' fill='#17130f'/>
+  <rect x='362' y='116' width='176' height='48' rx='18' fill='#d4b883' fill-opacity='0.6'/>
+  <rect x='218' y='236' width='464' height='604' rx='82' fill='url(#glass)' stroke='#d4b883' stroke-width='10'/>
+  <circle cx='450' cy='432' r='124' fill='#17130f' fill-opacity='0.94'/>
+  <circle cx='450' cy='432' r='112' fill='none' stroke='#d4b883' stroke-opacity='0.55' stroke-width='4'/>
+  <text x='450' y='452' text-anchor='middle' font-size='72' font-weight='700' font-family='Trebuchet MS, Segoe UI, sans-serif' fill='#f6ecd8'>HB</text>
+  <text x='450' y='690' text-anchor='middle' font-size='34' font-family='Trebuchet MS, Segoe UI, sans-serif' letter-spacing='7' fill='#d4b883'>Verified Brand Asset</text>
+  <text x='450' y='758' text-anchor='middle' font-size='40' font-weight='700' font-family='Trebuchet MS, Segoe UI, sans-serif' fill='#17130f'>Hugo Boss</text>
+  <text x='450' y='816' text-anchor='middle' font-size='24' font-family='Trebuchet MS, Segoe UI, sans-serif' fill='#17130f' fill-opacity='0.72'>Stable local fallback used when remote perfume image fails</text>
+</svg>
